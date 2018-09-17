@@ -1,7 +1,7 @@
 인기 게시글 리스트의 HTML 구조는 아래와 같다.(간략한 버전)
-This is a normal paragraph:
 
-<table class="board_table">
+
+> <table class="board_table">
 	<tbody>
 		<tr class="line" style="background-color:#ffffff">
 		    <td class="board_left"><a href="/zboard/zboard.php?id=iphone">아이폰포럼</a></td>
@@ -17,5 +17,3 @@ This is a normal paragraph:
 		</tr>
 	</tbody>
 </table>
-
-end code block.
